@@ -1,0 +1,251 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border: 2px solid #002b80;
+  border-radius: 8px;
+  margin: 10px;
+  flex-wrap: wrap;
+  background: white;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  border: 2px solid #002b80;
+  padding: 5px 15px;
+  border-radius: 10px;
+}
+
+.nav-links a {
+  margin: 0 5px;
+  border: 2px solid #002b80;
+  border-radius: 10px;
+  padding: 5px 10px;
+  text-decoration: none;
+  color: #002b80;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  background-color: #002b80;
+  color: white;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+}
+
+.search-box input {
+  padding: 5px;
+  border: 2px solid #002b80;
+  border-radius: 10px;
+}
+
+.search-box button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border: 2px solid #002b80;
+  border-radius: 10px;
+  background-color: #002b80;
+  color: white;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  height: 200px;
+  background: linear-gradient(135deg, #007bff, #002b80);
+  border-radius: 10px;
+  margin: 10px;
+}
+
+/* Main content layout */
+.main-content {
+  display: flex;
+  margin: 10px;
+  gap: 10px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.extra-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.extra-links a {
+  text-decoration: none;
+  color: #333;
+  margin: 5px 0;
+  padding: 6px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.extra-links a:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* Profile Dropdown */
+.profile-dropdown {
+  position: relative;
+  margin-top: 20px;
+}
+
+.profile-btn {
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.profile-btn:hover {
+  background-color: #0056b3;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  top: 40px;
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 8px;
+  text-decoration: none;
+  color: #333;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+
+/* Show dropdown on hover */
+.profile-dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Product section */
+.products {
+  flex: 4;
+  border: 2px solid #002b80;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.product-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.product-header button {
+  background-color: #002b80;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.product {
+  background-color: #0044cc;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.more-btn {
+  display: block;
+  margin: 20px auto 0;
+  background-color: #002b80;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  margin: 10px;
+  text-align: center;
+  border: 2px solid #002b80;
+  border-radius: 10px;
+  padding: 10px;
+  background: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .extra-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .extra-links a {
+    margin: 5px;
+  }
+}
